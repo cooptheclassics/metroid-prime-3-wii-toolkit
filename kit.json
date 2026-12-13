@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "metroid-prime-3-wii-toolkit",
+  "name": "Metroid Prime 3: Corruption Co-op Kit",
+  "system": "Wii",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore together",
+  "requirements": "Metroid Prime 3: Corruption USA v1.0 ROM, Wii emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/metroid-prime-3-wii-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
